@@ -1,0 +1,42 @@
+@{
+    ViewData["Title"] = "Golf Tutor Rate Calculator";
+}
+
+<div class="container mt-4">
+    <h2>Get Golf Tutoring</h2>
+    <p>Looking to shave a few strokes off your game? Enter the number of hours you'd like to book to see the total cost.</p>
+
+    <div class="row">
+        <div class="col-md-5">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="hours" class="form-label">Hours Needed:</label>
+                            <input type="number" class="form-control" id="hours" placeholder="e.g., 2" min="1">
+                            <div id="hours-error" class="text-danger mt-1"></div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="rate" class="form-label">Hourly Rate ($):</label>
+                            <input type="text" class="form-control" id="rate" value="50.00" readonly>
+                        </div>
+
+                        <button type="button" id="btnCalculate" class="btn btn-success w-100 mb-3">Calculate Total</button>
+
+                        <div class="mb-3">
+                            <label for="total" class="form-label fw-bold">Total Cost ($):</label>
+                            <input type="text" class="form-control fw-bold" id="total" readonly>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="mt-3">
+                <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary">
+                    &larr; Back to Home Page
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
